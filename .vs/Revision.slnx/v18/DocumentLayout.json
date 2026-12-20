@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\benab\\source\\repos\\Revision\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0A2E8D7-18F5-48DF-A422-64D8B99C5A05}|Revision\\Revision.csproj|c:\\users\\benab\\source\\repos\\revision\\revision\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{D0A2E8D7-18F5-48DF-A422-64D8B99C5A05}|Revision\\Revision.csproj|solutionrelative:revision\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\benab\\source\\repos\\Revision\\Revision\\.gitignore",
+              "RelativeDocumentMoniker": "Revision\\.gitignore",
+              "ToolTip": "C:\\Users\\benab\\source\\repos\\Revision\\Revision\\.gitignore",
+              "RelativeToolTip": "Revision\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-20T09:25:52.799Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
